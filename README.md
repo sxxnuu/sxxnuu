@@ -1,16 +1,18 @@
-## Gachon Univ. AI department 👋
-Open Source SW
-<!--
-**sxxnuu/sxxnuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi! 👋
 
-Here are some ideas to get you started:
+I'm an undergraduate student majoring in **Artificial Intelligence at Gachon University**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in **Computer Networking, Machine Learning, NLP, and Backend Development**.
+
+I enjoy learning how computer systems work and applying what I learn through hands-on projects.
+
+### 🔍 Interests
+- Computer Networking
+- Machine Learning & Natural Language Processing
+- Backend Development
+- Database Systems
+
+### 🛠 Tech Stack
+- **Languages:** Python, C, Java, SQL
+- **Backend & Database:** Flask, MySQL
+- **Tools:** Git, GitHub, VS Code, Wireshark, Postman
